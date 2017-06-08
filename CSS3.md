@@ -12,7 +12,7 @@ developer.mozilla.org
 
 #### przycisk wygenerowany przez CSS3
 
-<button type="button" class="przycisk"> Wciśnij mnie</button>
+    <button type="button" class="przycisk"> Wciśnij mnie</button>
 
     .przycisk {
        font-size: 14px;
