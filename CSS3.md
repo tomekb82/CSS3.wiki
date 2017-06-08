@@ -51,5 +51,11 @@ developer.mozilla.org
 
 na początku ładujemy biblitekę a póżniej dodatki
 
-- modernizr.com
+- modernizr.com - pobieramy .js i dołączamy
+
+pozwala na sprawdzenie które moduły są załadowane
+
+
+
+- 
 
