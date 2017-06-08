@@ -43,3 +43,13 @@ developer.mozilla.org
            0px -1px 0px rgba(000,000,000,0.4),
            0px 1px 0px rgba(000,000,000,0.3);
     }
+
+
+#### kompatybilnosc wsteczna - narzędzia:
+
+- ecsstender.org - mała biblioteka, pobieramy, dodajemy plik .js biblioteki + extendery
+
+na początku ładujemy biblitekę a póżniej dodatki
+
+- modernizr.com
+
