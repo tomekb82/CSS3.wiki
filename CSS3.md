@@ -55,7 +55,5 @@ na początku ładujemy biblitekę a póżniej dodatki
 
 pozwala na sprawdzenie które moduły są załadowane
 
-
-
-- 
+- reset CSS: html5doctor.com 
 
