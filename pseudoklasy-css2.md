@@ -31,3 +31,8 @@
 - hover
 
 - linki (link,visited,hiver,avtive) - istotna kolejność w pliku css
+
+- nth-child, nth-last-child, nth-of-type, nth-last-of-type
+
+        tr:nth-child(even)
+
