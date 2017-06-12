@@ -1,5 +1,5 @@
 
-### dziedziczenie:
+### selektory potomków:
 
 - zaznacza wszystkie akapity ALE tylko **bezpośrednie** dzieci sekcji
 
