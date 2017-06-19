@@ -23,3 +23,11 @@
 - img[src]
 
 - a[href^="http://"]
+
+- img[src$=".jpg"]
+
+- img:not(.aaa) - obrazek nieposiadajacy klasy aaa
+
+- a:not([href^="http://"])
+
+- 
