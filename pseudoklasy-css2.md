@@ -26,7 +26,7 @@
 
 - only-child/only-of-type
 
-- "::" - zaznacz ostatnie słowo, ostatnią literę w jakimś elemencie
+- "::" - zaznacz ostatnie słowo, ostatnią literę w jakimś elemencie, ::first-letter, ::first-line
 
 - hover
 
