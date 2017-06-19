@@ -15,15 +15,20 @@ w FF:
 - efekt odbicia:
 
 p.odbicie{
+
   -webkit-box-reflect: below -25px -webkit-radient(
+
 linear,
+
 left top, left bottom,
+
 from(transparent),
+
 color-stop(0.3, transparent),
+
 to(rgba(255,255,255,0.3))
+
 );
 
 }
-
-
 
