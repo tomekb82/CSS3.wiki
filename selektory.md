@@ -12,3 +12,14 @@
 - zaznacza wszystkie elementy które są **rodzeństwem** i występuja **po sekcji**
 
         section ~p  
+
+
+### selektory atrybutów:
+
+- np. img[alt] - wszystkie obrazki posiadajace atrybut alt
+
+- img[alt="abc"], img[alt^="abc"], img[alt$="abc"], img[alt*="abc"], img[alt|="abc"], img[alt~="abc"]
+
+- img[src]
+
+- a[href^="http://"]
