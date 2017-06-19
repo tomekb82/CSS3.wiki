@@ -1,0 +1,1 @@
+- kółeczko: border-radius:50%
