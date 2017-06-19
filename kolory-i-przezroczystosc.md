@@ -1,4 +1,4 @@
-- formaty:
+### formaty:
 
 - hex
 - rgba
@@ -7,3 +7,5 @@
 - cmyk
 
 - kimili.com - rgba dla IE
+
+- pobieranie darmowych zestawien kolorystycznych: kuler.adobe.com
