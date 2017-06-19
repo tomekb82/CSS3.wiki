@@ -30,7 +30,7 @@
 
 - hover
 
-- linki (link,visited,hiver,avtive) - istotna kolejność w pliku css
+- linki (link,visited,hover,active) - istotna kolejność w pliku css
 
 - nth-child, nth-last-child, nth-of-type, nth-last-of-type
 
