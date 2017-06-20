@@ -22,3 +22,10 @@ url(b.png) no-repeat,
 
  #fff;
 
+
+### wzorki w css
+
+- lea.verou.me/css3patterns - uwaga: nie wszystkie przegladarki to wspieraja poprawnie
+
+
+
