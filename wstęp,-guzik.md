@@ -1,17 +1,14 @@
 
-CSS3 
-
 ### www
 
 beta.theexpressiveweb.com
 
 developer.mozilla.org
 
-### start
 
-#### automatyzacja generacji prefiksów: prefixr.com
+### automatyzacja generacji prefiksów: prefixr.com
 
-#### przycisk wygenerowany przez CSS3
+### przycisk wygenerowany przez CSS3
 
     <button type="button" class="przycisk"> Wciśnij mnie</button>
 
@@ -46,7 +43,7 @@ developer.mozilla.org
     }
 
 
-#### kompatybilnosc wsteczna - narzędzia:
+### kompatybilnosc wsteczna - narzędzia:
 
 - ecsstender.org - mała biblioteka, pobieramy, dodajemy plik .js biblioteki + extendery
 
