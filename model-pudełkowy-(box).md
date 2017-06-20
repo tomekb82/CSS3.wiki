@@ -30,4 +30,4 @@ kontenerow dzieci
 
 box-ordinal-group: 4; - zmiana oryginalnego miejsca sekcji na inne niż zdefiniowane w kodzie
 
--wyrównanie sekcji
+box-align: end/center; - przesuniecie sekcji na doł/na srodek kontenera
