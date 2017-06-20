@@ -1,5 +1,5 @@
 
-chronologia rozwoju layoutowania:
+### chronologia rozwoju layoutowania:
 
 1. w oparciu o tabelki
 
@@ -9,3 +9,9 @@ chronologia rozwoju layoutowania:
 
 4. nowy model pudełkowy(box)
 
+
+###
+
+- margines, padding, obramowanie - dodaje do kontera pewien narzut
+
+- box-sizing: border-box;  - nie wlicza powyższych wartości, wartosc width jest kluczowa, bez wzgledu jaki mamy border,margines, użyteczne przy np.float=left
