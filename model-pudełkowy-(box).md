@@ -35,3 +35,15 @@ kontenerow dzieci
 box-ordinal-group: 4; - zmiana oryginalnego miejsca sekcji na inne niż zdefiniowane w kodzie
 
 box-align: end/center; - przesuniecie sekcji na doł/na srodek kontenera
+
+
+### tekst
+
+- jezeli mamy ustalony rozmiar kontenera (np.width) i ustawimy:
+
+white-space: nowrap; - brak zawijania tekstu, tekst w jednej linii, NIE POZWALA zmniejszyć kontenera poniżej
+kiedy tekst się nie mieści (można też zrobić to samo przez min-width)
+
+overflow: hidden; - tekst zostanie przyciety do szerokosci kontenera
+
+text-overflow: ellipsis; - zostaną dodane "..." jeżeli tekst się nie mieści
