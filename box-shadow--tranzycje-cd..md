@@ -15,5 +15,15 @@
 
 - przykrywanie zdjec: position:relative; z-index:10;
 
+- fajna animacja rotacji pionowej ikony:
+
+        img{
+            transform:rotateY(0deg);
+            transition: all 3s ease-in-out;
+        }
+        img:hover{
+            transform: rotateY(180deg);
+        }
+
 
 
