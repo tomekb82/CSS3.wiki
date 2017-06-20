@@ -1,6 +1,8 @@
 
 uwaga: wazne jest dodawanie odpowiednich prefiksow dla roznych przegladarek bo to moze byc powod niedzialania
 
+uwaga: warto jeszcze poczekac z ustabilizowaniem modelu pudełkowego przed stosowaniem na produkcji
+
 ### chronologia rozwoju layoutowania:
 
 1. w oparciu o tabelki
