@@ -1,5 +1,7 @@
 
-uwaha: pamiętaj o prefiksach dla roznych przegladarek
+uwaga: pamiętaj o prefiksach dla roznych przegladarek
+
+www:westciv.com/tools/transforms/index.html - online'owa weryfikacji transformacji
 
 - typy transformacji:
 
