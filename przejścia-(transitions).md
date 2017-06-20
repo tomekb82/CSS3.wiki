@@ -20,5 +20,5 @@
 
 skrócona notacja 
 
-        transition: property duration timing
+        transition: property duration timing ....
 
