@@ -1,0 +1,1 @@
+border-image: url("obraz.png") 4 4 4 4 repeat repeat;
