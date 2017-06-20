@@ -10,8 +10,18 @@
 4. nowy model pudełkowy(box)
 
 
-###
+### box-sizing
 
 - margines, padding, obramowanie - dodaje do kontera pewien narzut
 
 - box-sizing: border-box;  - nie wlicza powyższych wartości, wartosc width jest kluczowa, bez wzgledu jaki mamy border,margines, użyteczne przy np.float=left
+
+
+### wykorzystanie box modelu
+
+- display: box;  (flexbox) - przygotowanie sekcji nadrzendej do modelu pudelkowego 
+
+- box-flex: 1; - nadana elementom dzieci mowi ze ma byc zastosowany model pudelkowy, okreslaja relacje w rozmiarach
+kontenerow dzieci
+
+- zmiana orientacji: box-orient: vertical/horizontal; - można zmieniać przez media queries dla wersji mobile/tablet
