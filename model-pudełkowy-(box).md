@@ -25,3 +25,9 @@
 kontenerow dzieci
 
 - zmiana orientacji: box-orient: vertical/horizontal; - można zmieniać przez media queries dla wersji mobile/tablet
+
+### inne przydatne funkcje
+
+box-ordinal-group: 4; - zmiana oryginalnego miejsca sekcji na inne niż zdefiniowane w kodzie
+
+-wyrównanie sekcji
