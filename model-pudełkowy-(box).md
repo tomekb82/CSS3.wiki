@@ -1,4 +1,6 @@
 
+uwaga: wazne jest dodawanie odpowiednich prefiksow dla roznych przegladarek bo to moze byc powod niedzialania
+
 ### chronologia rozwoju layoutowania:
 
 1. w oparciu o tabelki
