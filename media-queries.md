@@ -24,3 +24,7 @@ desktop
         section {
             box-orient: horizontal;
         }
+
+- ukrywanie elementów: display: block/none;
+
+- centrowanie div'a w poziomie: margin: 0 auto;
