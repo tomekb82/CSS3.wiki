@@ -34,3 +34,11 @@ desktop
 Jezeli chcemy cos wypozycjonowac wzgledem rodzica to musimy ustawic
 na rodzicu position: relative a na dziecku position:absolute
 i wtedy dziecko będzie pozycjonowane względem rodzica.
+
+
+- dla tableta
+
+wszystko skalujemy od lewej do prawej:  width:100%
+
+- eliminacja floatów, kiedy np. guziki sa obok siebie: float:none;
+
