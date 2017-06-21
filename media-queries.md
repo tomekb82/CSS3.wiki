@@ -28,3 +28,9 @@ desktop
 - ukrywanie elementów: display: block/none;
 
 - centrowanie div'a w poziomie: margin: 0 auto;
+
+- pozycjonowanie relatywne/absolutne
+
+Jezeli chcemy cos wypozycjonowac wzgledem rodzica to musimy ustawic
+na rodzicu position: relative a na dziecku position:absolute
+i wtedy dziecko będzie pozycjonowane względem rodzica.
