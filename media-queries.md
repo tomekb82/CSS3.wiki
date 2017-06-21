@@ -1,12 +1,15 @@
 mobile
+
         @media all and (max-width: 480px){
         }
 
 tablet
+
         @media all and (min-width: 481px) and (max-width: 768px){
         }
 
 desktop
+
         @media all and (min-width: 769px){
         }
 
