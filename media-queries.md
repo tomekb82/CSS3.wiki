@@ -17,3 +17,10 @@ desktop
 - dopasowanie/skalowanie zdjęcia w zależnosci od rozczielczosci
 
         background-size: cover
+
+- zmiana orientacji w tablecie -> zmiana wyglądu strony
+
+        @media all and (orientation:landscape){
+        section {
+            box-orient: horizontal;
+        }
